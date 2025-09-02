@@ -13,9 +13,9 @@ class ElectionSerializer(serializers.ModelSerializer):
         
         class Meta:
              model = Election
-             fields = ['id', 'name', 'description', 'start_time', 'end_time', 'aspirants']
+             fields = ['id', 'Name', 'description', 'start_time', 'end_time', 'candidates']
 
 class VoteSerializer(serializers.ModelSerializer):
       class Meta:
         model = Vote
-        fields = ['aspirant']
+        fields = ['candidate']

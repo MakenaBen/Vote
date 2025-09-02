@@ -8,11 +8,11 @@ from rest_framework.response import Response
 class ElectionListView(generics.ListAPIView):
     queryset = Election.objects.all()
     serializer_class = ElectionSerializer
-    permission_classes = [permissions.IsAuthenticated]
+    #permission_classes = [permissions.IsAuthenticated]
 
 class CastVoteView(generics.CreateAPIView):
     serializer_class = VoteSerializer
-    permission_classes = [permissions.IsAuthenticated]
+    #permission_classes = [permissions.IsAuthenticated]
 
     def post(self, request, *args, **kwargs):
         election_id = self.kwargs['election_id']

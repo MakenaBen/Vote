@@ -1,0 +1,1 @@
+syncs with blockchain to ensure smooth rendering of results to frontend; 
