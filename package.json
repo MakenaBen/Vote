@@ -1,0 +1,19 @@
+{
+  "name": "bcsync",
+  "version": "1.0.0",
+  "description": "Blockchain sync logic",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MakenaBen/Vote.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/MakenaBen/Vote/issues"
+  },
+  "homepage": "https://github.com/MakenaBen/Vote#readme"
+}
